@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".55">
+      <stop stop-color="#07395d"/><stop offset=".5" stop-color="#0d7990"/><stop offset="1" stop-color="#063e67"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#7bfff9"/><stop offset="1" stop-color="#0eece6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".45" y2="1">
+      <stop stop-color="#45fbe4" stop-opacity=".74"/><stop offset=".58" stop-color="#168dad" stop-opacity=".87"/>
+      <stop offset="1" stop-color="#03577e" stop-opacity=".92"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#8ffff6"/><stop offset=".44" stop-color="#0bbeca"/><stop offset=".5" stop-color="#a7fff7"/>
+      <stop offset=".52" stop-color="#dcffff"/><stop offset="1" stop-color="#69f7ff"/>
+    </linearGradient>
+    <linearGradient id="tile" x2="1" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#68ffe3"/>
+    </linearGradient>
+    <pattern id="cells" width="15" height="15" patternUnits="userSpaceOnUse">
+      <rect width="15" height="15" fill="none" stroke="#b0fcff" stroke-opacity=".62" stroke-width=".95"/>
+    </pattern>
+    <pattern id="floor" width="54" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 0 54 24M0 24 54 0" stroke="#bcffff" fill="none" stroke-width=".5"/>
+      <circle cx="27" cy="12" r="1.2" fill="#c3fffd"/>
+    </pattern>
+    <g id="layer">
+      <path d="M-120 54 0 108 120 54V59L0 113-120 59Z" fill="url(#edge)" opacity=".9"/>
+      <g transform="matrix(1 .45 -1 .45 0 0)">
+        <rect width="120" height="120" fill="url(#glass)" stroke="#a5fffb" stroke-width="1.5"/>
+        <rect width="120" height="120" fill="url(#cells)"/>
+      </g>
+    </g>
+    <g id="lit">
+      <circle cx="7.5" cy="7.5" r="23" fill="url(#glow)" opacity=".8"/>
+      <rect x=".7" y=".7" width="13.6" height="13.6" rx=".85" fill="url(#tile)" stroke="#fff"/>
+    </g>
+    <g id="matrix" transform="matrix(1 .45 -1 .45 0 0)">
+      <use href="#lit" x="15" y="15"/><use href="#lit" x="45"/>
+      <use href="#lit" x="0" y="60"/><use href="#lit" x="45" y="45"/>
+      <use href="#lit" x="90" y="15"/><use href="#lit" x="30" y="90"/>
+      <use href="#lit" x="105" y="60"/><use href="#lit" x="75" y="75"/>
+      <use href="#lit" x="60" y="105"/><use href="#lit" x="105" y="105"/>
+    </g>
+    <g id="trace" fill="none" stroke="#94fff6" stroke-dasharray="3 3" stroke-width="1">
+      <path d="M-75 74v48M-30 94v48M75 74v48M30 94v48M0 109v48"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h400v230H0z"/>
+  <path fill="url(#floor)" opacity=".22" d="M0 0h400v230H0z"/>
+  <ellipse cx="200" cy="113" rx="186" ry="164" fill="url(#glow)" opacity=".58"/>
+  <g transform="translate(200 13)">
+    <use href="#layer" y="94"/>
+    <use href="#matrix" transform="translate(0 94) scale(-1 1)"/>
+    <use href="#trace" y="47"/>
+    <use href="#layer" y="47"/>
+    <use href="#matrix" transform="translate(0 155) scale(1 -1)"/>
+    <use href="#trace"/>
+    <use href="#layer"/>
+    <use href="#matrix"/>
+  </g>
+  <g fill="none" stroke="#99fff6" stroke-width="1.4">
+    <path d="M0 72 52 95V143L2 166M400 72 348 95V143L400 166"/>
+    <path d="M30 0 112 36 84 49M371 0 289 36 317 49M79 230 119 212 78 194M321 230 281 212 322 194" opacity=".5"/>
+  </g>
+  <g fill="#ccfffc">
+    <circle cx="52" cy="95" r="3"/><circle cx="348" cy="143" r="3"/>
+    <circle cx="84" cy="49" r="2.2"/><circle cx="317" cy="49" r="2.2"/>
+    <circle cx="78" cy="194" r="2.2"/><circle cx="322" cy="194" r="2.2"/>
+  </g>
+</svg>

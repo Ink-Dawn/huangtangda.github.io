@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>黄堂达 · Tang Da Huang | Ink-Dawn</title>
+  <meta name="description" content="黄堂达，西安电子科技大学人工智能学院本科生。研究大模型高效推理、跨地域服务系统与多模态评测。Tang Da Huang, Xidian University.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="print.css" media="print">
+  <script src="site.js" defer></script>
+  <script src="terrain.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.7 14.4A9 9 0 0 1 9.6 3.3a9 9 0 1 0 11.1 11.1Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.5 4.5l1.8 1.8m11.4 11.4 1.8 1.8m0-15-1.8 1.8M6.3 17.7l-1.8 1.8"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.6"/><path d="m3 6.5 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.8-.25.8-.56v-2.17c-3.25.71-3.94-1.39-3.94-1.39-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.7.08-.7 1.18.08 1.8 1.2 1.8 1.2 1.04 1.8 2.74 1.28 3.41.98.11-.76.41-1.28.74-1.58-2.59-.29-5.31-1.29-5.31-5.73 0-1.27.45-2.31 1.19-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11.1 11.1 0 0 1 5.84 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.08.74.81 1.19 1.85 1.19 3.12 0 4.45-2.73 5.43-5.32 5.72.42.36.79 1.07.79 2.16v3.21c0 .31.21.68.81.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M13.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5zM13.5 2v6.5H20M8 13h8m-8 4h6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="6.3"/><path d="m7.8 13.3-1.7 8.5 5.9-3.3 5.9 3.3-1.7-8.5"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 3h12v5q0 7-6 7T6 8zM6 5H2q0 6 5 6M18 5h4q0 6-5 6m-5 4v5m-5 1h10"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12q10 4 20 0m-10 1v3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#about"><img src="mark.svg" alt="" width="38" height="38">Ink-Dawn</a>
+      <nav id="nav">
+        <a href="#about" aria-current="location"><span lang="zh-CN">关于我</span><span lang="en">About</span></a>
+        <a href="#research"><span lang="zh-CN">研究成果</span><span lang="en">Research</span></a>
+        <a href="#experience"><span lang="zh-CN">个人经历</span><span lang="en">Experience</span></a>
+        <a href="#honors"><span lang="zh-CN">荣誉奖项</span><span lang="en">Honors</span></a>
+      </nav>
+      <div class="tools">
+        <button id="language"><svg class="icon globe" aria-hidden="true"><use href="#i-globe"/></svg><span lang="zh-CN">EN</span><span lang="en">中文</span></button>
+        <button id="theme"><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg><span lang="zh-CN">切换主题</span><span lang="en">Toggle theme</span></button>
+        <button id="menu" aria-controls="nav" aria-expanded="false"><svg class="icon menu" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon close" aria-hidden="true"><use href="#i-close"/></svg><span lang="zh-CN">导航菜单</span><span lang="en">Navigation menu</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" aria-labelledby="identity">
+      <div class="landscape" aria-hidden="true"><canvas></canvas></div>
+      <div class="wrap">
+        <h1 id="identity">黄堂达 <span>Tang Da Huang</span></h1>
+        <p class="affiliation"><svg class="icon cap" aria-hidden="true"><use href="#i-cap"/></svg><span lang="zh-CN">西安电子科技大学 <em>·</em> 人工智能学院 <em>·</em> 本科生</span><span lang="en">AI Undergraduate <em>·</em> Xidian University</span></p>
+        <p class="bio"><span lang="zh-CN">我研究<strong>大模型高效推理与服务系统</strong>，关注高效注意力机制、多智能体推理与跨地域调度，也在探索<strong>多模态大模型评测</strong>。</span><span lang="en">I study <strong>efficient LLM inference and serving</strong>, with a focus on efficient attention, multi-agent reasoning and cross-region scheduling. I also work on <strong>multimodal evaluation</strong>.</span></p>
+        <div class="actions">
+          <a href="mailto:24209100251@stu.xidian.edu.cn" class="primary"><svg class="icon mail" aria-hidden="true"><use href="#i-mail"/></svg><span lang="zh-CN">联系我</span><span lang="en">Email me</span></a>
+          <a href="https://github.com/Ink-Dawn" target="_blank" rel="noopener noreferrer"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg>GitHub<svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a href="Tang-Da-Huang-CV.pdf" id="cv" target="_blank" rel="noopener noreferrer"><svg class="icon file" aria-hidden="true"><use href="#i-file"/></svg><span lang="zh-CN">个人简历</span><span lang="en">CV</span><svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <p class="print-skills"><b><span lang="zh-CN">技术技能</span><span lang="en">Technical skills</span></b> &nbsp; Python, C, C++, CUDA, MATLAB, Linux, vLLM, SGLang</p>
+        <p class="print-contact"><a href="mailto:24209100251@stu.xidian.edu.cn">24209100251@stu.xidian.edu.cn</a> · <a href="https://github.com/Ink-Dawn">github.com/Ink-Dawn</a></p>
+      </div>
+    </section>
+
+    <section id="research" class="wrap block" aria-labelledby="research-title">
+      <div class="section-head">
+        <h2 id="research-title"><span lang="zh-CN">研究成果</span><span lang="en">Research</span><small lang="zh-CN">RESEARCH</small></h2>
+        <div class="filters" role="group" aria-labelledby="research-title">
+          <button data-filter="all" aria-pressed="true"><span lang="zh-CN">全部</span><span lang="en">All</span></button>
+          <button data-filter="published" aria-pressed="false"><span lang="zh-CN">已发表</span><span lang="en">Published</span></button>
+          <button data-filter="review" aria-pressed="false"><span lang="zh-CN">在审</span><span lang="en">Under review</span></button>
+        </div>
+      </div>
+
+      <article data-status="published">
+        <img src="art/magic.svg" alt="" width="400" height="230">
+        <div class="paper">
+          <div class="meta">
+            <span class="venue">ACL 2026</span>
+            <span lang="zh-CN">多模态评测</span><span lang="en">Multimodal Evaluation</span>
+          </div>
+          <h3><a href="https://aclanthology.org/2026.acl-long.1314/" target="_blank" rel="noopener noreferrer">MagicBench: Diagnosing Visual Agency Loss and Semantic Dependency in Multimodal LLMs</a></h3>
+          <p class="authors"><b>Tang Da Huang</b>, Weidong Tang, Wen Qi Xu, Xianpeng Guo</p>
+          <div class="resources">
+            <a href="https://aclanthology.org/2026.acl-long.1314/" target="_blank" rel="noopener noreferrer"><svg class="icon file" aria-hidden="true"><use href="#i-file"/></svg><span lang="zh-CN">论文</span><span lang="en">Paper</span></a>
+            <a href="https://github.com/Ink-Dawn/MagicBench" target="_blank" rel="noopener noreferrer"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg><span lang="zh-CN">代码</span><span lang="en">Code</span></a>
+            <button class="summary" aria-expanded="false" aria-controls="summary-magic"><span lang="zh-CN">摘要</span><span lang="en">Summary</span><svg class="icon down" aria-hidden="true"><use href="#i-down"/></svg></button>
+          </div>
+          <p class="abstract" id="summary-magic" hidden><span lang="zh-CN">当魔术师的解说和画面发生冲突时，多模态大模型会相信哪一个？我设计了 MagicBench，用 402 段魔术视频比较模型在不同音频条件下的表现，分析它们何时会忽略画面中的关键证据。</span><span lang="en">When a magician’s narration contradicts what happens on screen, which does a multimodal model trust? I designed MagicBench to compare responses to 402 magic videos under different audio conditions and identify when models overlook visual evidence.</span></p>
+        </div>
+      </article>
+
+      <article data-status="published">
+        <img src="art/sfa.svg" alt="" width="400" height="230">
+        <div class="paper">
+          <div class="meta">
+            <span class="venue">ICLR 2026</span>
+            <span lang="zh-CN">高效注意力</span><span lang="en">Efficient Attention</span>
+          </div>
+          <h3><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/13e386233fe29d15525e7114fede6ce0-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Scaling Attention via Feature Sparsity</a></h3>
+          <p class="authors">Yan Xie, Tiansheng Wen, <b>Tang Da Huang</b>, Bo Chen, Chenyu You, Stefanie Jegelka, Yifei Wang</p>
+          <div class="resources">
+            <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/13e386233fe29d15525e7114fede6ce0-Abstract-Conference.html" target="_blank" rel="noopener noreferrer"><svg class="icon file" aria-hidden="true"><use href="#i-file"/></svg><span lang="zh-CN">论文</span><span lang="en">Paper</span></a>
+            <a href="https://github.com/YannX1e/Sparse-Feature-Attention" target="_blank" rel="noopener noreferrer"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg><span lang="zh-CN">代码</span><span lang="en">Code</span></a>
+            <button class="summary" aria-expanded="false" aria-controls="summary-sfa"><span lang="zh-CN">摘要</span><span lang="en">Summary</span><svg class="icon down" aria-hidden="true"><use href="#i-down"/></svg></button>
+          </div>
+          <p class="abstract" id="summary-sfa" hidden><span lang="zh-CN">我们将注意力机制中的查询和键表示为稀疏向量，在保留所有词元的同时减少计算量。我负责 GPT-2 和 Qwen3 上的预训练与微调实验，并参与 FlashSFA 算子的设计和验证。</span><span lang="en">We encode queries and keys as sparse vectors to reduce the cost of attention while retaining all tokens. I ran pretraining and fine-tuning experiments on GPT-2 and Qwen3 and helped design and validate the FlashSFA kernel.</span></p>
+        </div>
+      </article>
+
+      <article data-status="review">
+        <img src="art/ravel.svg" alt="" width="400" height="230">
+        <div class="paper">
+          <div class="meta">
+            <span class="venue"><span lang="zh-CN">在审</span><span lang="en">Under review</span></span>
+            <span lang="zh-CN">跨地域调度</span><span lang="en">Geo-Distributed Serving</span>
+          </div>
+          <h3>RAVEL: Reversible SLO-Aware Virtual Placement for Geo-Distributed LLM Serving</h3>
+          <p class="authors"><b>Tang Da Huang</b>, Lin Huangxing, Wen Qi Xu, Kainan Lin, YuHang Liu, Bo Chen</p>
+          <div class="resources">
+            <a href="https://github.com/Ink-Dawn/RAVEL" target="_blank" rel="noopener noreferrer"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg><span lang="zh-CN">代码</span><span lang="en">Code</span></a>
+            <button class="summary" aria-expanded="false" aria-controls="summary-ravel"><span lang="zh-CN">摘要</span><span lang="en">Summary</span><svg class="icon down" aria-hidden="true"><use href="#i-down"/></svg></button>
+          </div>
+          <p class="abstract" id="summary-ravel" hidden><span lang="zh-CN">当集群负载发生变化时，已分配的推理请求能否在执行前改派？我设计了可逆的跨地域调度机制，在请求的延迟预算内调整路由，并用 vLLM 在三个集群上验证了它。</span><span lang="en">Can we change where a request runs as cluster load shifts? I designed a routing policy that can revise assignments within a request’s latency budget and evaluated it on three geographically distributed vLLM clusters.</span></p>
+        </div>
+      </article>
+
+      <article data-status="review">
+        <img src="art/sigma.svg" alt="" width="400" height="230">
+        <div class="paper">
+          <div class="meta">
+            <span class="venue"><span lang="zh-CN">在审</span><span lang="en">Under review</span></span>
+            <span lang="zh-CN">多智能体推理</span><span lang="en">Multi-Agent Inference</span>
+          </div>
+          <h3>SIGMA: Shared-Latent Iterative Graph-of-Thought Multi-Agent Inference with KV-Native Runtime Control</h3>
+          <p class="authors"><b>Tang Da Huang</b>, Yan Xie, Weidong Tang, Bo Chen, et al.</p>
+          <div class="resources">
+            <button class="summary" aria-expanded="false" aria-controls="summary-sigma"><span lang="zh-CN">摘要</span><span lang="en">Summary</span><svg class="icon down" aria-hidden="true"><use href="#i-down"/></svg></button>
+          </div>
+          <p class="abstract" id="summary-sigma" hidden><span lang="zh-CN">多个智能体在不同分支上推理时，常常重复处理相同的上下文。我在 SGLang 上实现了图感知调度与前缀复用，让分支共享中间状态，并评估它对响应延迟与回答质量的影响。</span><span lang="en">Multiple agents often process the same context on different reasoning branches. I implemented graph-aware scheduling and prefix reuse in SGLang so branches can share intermediate states, then measured the effects on latency and answer quality.</span></p>
+        </div>
+      </article>
+
+      <article data-status="review">
+        <img src="art/geopace.svg" alt="" width="400" height="230">
+        <div class="paper">
+          <div class="meta">
+            <span class="venue"><span lang="zh-CN">在审</span><span lang="en">Under review</span></span>
+            <span lang="zh-CN">跨地域调度</span><span lang="en">Geo-Distributed Serving</span>
+          </div>
+          <h3>GeoPace: Capacity-Aware Cross-Region Scheduling for LLM Serving</h3>
+          <p class="authors">Rongwei Lu, <b>Tangda Huang</b>, Jingyan Jiang, Haotian Dong, Zhi Wang</p>
+          <div class="resources">
+            <button class="summary" aria-expanded="false" aria-controls="summary-geopace"><span lang="zh-CN">摘要</span><span lang="en">Summary</span><svg class="icon down" aria-hidden="true"><use href="#i-down"/></svg></button>
+          </div>
+          <p class="abstract" id="summary-geopace" hidden><span lang="zh-CN">跨地域集群的状态反馈存在延迟，调度器可能把过多请求发往同一地区。我们按集群容量分配请求并预热远端 KV 缓存。我负责在多种负载下评测系统，并验证了三地实际部署的表现。</span><span lang="en">Delayed load reports can send too many requests to the same region. We route requests in proportion to cluster capacity and prewarm remote KV caches. I led the workload evaluation and tested the system across three cities.</span></p>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience" class="wrap block" aria-labelledby="experience-title">
+      <h2 id="experience-title"><span lang="zh-CN">个人经历</span><span lang="en">Experience</span><small lang="zh-CN">EXPERIENCE</small></h2>
+      <div class="timeline">
+        <div>
+          <svg class="icon cap" aria-hidden="true"><use href="#i-cap"/></svg>
+          <div>
+            <h3><span lang="zh-CN">西安电子科技大学</span><span lang="en">Xidian University</span></h3>
+            <p class="role"><span lang="zh-CN">人工智能学院 · 人工智能专业本科生</span><span lang="en">School of Artificial Intelligence · AI undergraduate</span></p>
+            <p><span lang="zh-CN">GPA 3.9 / 4.0，大二专业理论与科研实践排名 1 / 153。</span><span lang="en">GPA 3.9 / 4.0. Ranked 1st of 153 in academic theory and research practice in my second year.</span></p>
+          </div>
+          <small><span lang="zh-CN">2024.09 – 至今</span><span lang="en">Sep 2024 – Present</span></small>
+        </div>
+        <div>
+          <svg class="icon bag" aria-hidden="true"><use href="#i-bag"/></svg>
+          <div>
+            <h3><span lang="zh-CN">清华大学深圳国际研究生院</span><span lang="en">Tsinghua Shenzhen International Graduate School</span></h3>
+            <p class="role"><span lang="zh-CN">王智老师课题组 · 科研实习生</span><span lang="en">Research intern · Prof. Zhi Wang’s group</span></p>
+            <p><span lang="zh-CN">参与 GeoPace 跨地域调度系统的开发，负责异构集群上的实验设计、评测与性能分析。</span><span lang="en">I helped implement GeoPace and led experiment design, evaluation and performance analysis across heterogeneous clusters.</span></p>
+          </div>
+        </div>
+        <div>
+          <svg class="icon code" aria-hidden="true"><use href="#i-code"/></svg>
+          <div>
+            <h3><span lang="zh-CN">基于 M2TR 与 YOLO 的 AI 换脸检测</span><span lang="en">Deepfake Detection with M2TR and YOLO</span></h3>
+            <p class="role"><span lang="zh-CN">国家级大学生创新创业训练计划 · 第一主持人</span><span lang="en">Project lead · National Undergraduate Innovation and Entrepreneurship Training Program</span></p>
+            <p><span lang="zh-CN">将人脸定位与伪造检测模型结合，在云服务器上部署了实时换脸检测服务。</span><span lang="en">I combined face localization with forgery detection and deployed a real-time deepfake detection service in the cloud.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="honors" class="wrap block" aria-labelledby="honors-title">
+      <h2 id="honors-title"><span lang="zh-CN">荣誉奖项</span><span lang="en">Honors</span><small lang="zh-CN">HONORS</small></h2>
+      <div class="awards">
+        <div>
+          <h3><svg class="icon award" aria-hidden="true"><use href="#i-award"/></svg><span lang="zh-CN">奖学金</span><span lang="en">Scholarships</span></h3>
+          <ul>
+            <li><span lang="zh-CN">国家奖学金</span><span lang="en">National Scholarship</span></li>
+            <li><span lang="zh-CN">小米奖学金</span><span lang="en">Xiaomi Scholarship</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3><svg class="icon trophy" aria-hidden="true"><use href="#i-trophy"/></svg><span lang="zh-CN">竞赛获奖</span><span lang="en">Competitions</span></h3>
+          <ul>
+            <li><span lang="zh-CN">全国大学生数学竞赛</span><span lang="en">Chinese Mathematics Competitions for College Students</span><b><span lang="zh-CN">省一等奖</span><span lang="en">Provincial First Prize</span></b></li>
+            <li><span lang="zh-CN">全国大学生数学建模竞赛</span><span lang="en">China Undergraduate Mathematical Contest in Modeling</span><b><span lang="zh-CN">省二等奖</span><span lang="en">Provincial Second Prize</span></b></li>
+            <li><span lang="zh-CN">全国大学生创新创业大赛</span><span lang="en">National College Student Innovation and Entrepreneurship Competition</span><b><span lang="zh-CN">省三等奖</span><span lang="en">Provincial Third Prize</span></b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Tang Da Huang</span>
+      <a href="mailto:24209100251@stu.xidian.edu.cn"><svg class="icon mail" aria-hidden="true"><use href="#i-mail"/></svg>24209100251@stu.xidian.edu.cn</a>
+      <a href="https://github.com/Ink-Dawn" target="_blank" rel="noopener noreferrer"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+      <a class="top" href="#about"><span lang="zh-CN">回到顶部</span><span lang="en">Back to top</span><svg class="icon up" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

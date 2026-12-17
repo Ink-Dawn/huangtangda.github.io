@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+  <defs>
+    <radialGradient id="sky" r=".73">
+      <stop stop-color="#bc8dfb"/><stop offset=".42" stop-color="#7243d0"/><stop offset="1" stop-color="#271960"/>
+    </radialGradient>
+    <radialGradient id="pearl" cx=".32" cy=".23" r=".84">
+      <stop stop-color="white"/><stop offset=".14" stop-color="#ebdcff"/><stop offset=".47" stop-color="#ad83fa"/>
+      <stop offset=".8" stop-color="#591dc0"/><stop offset="1" stop-color="#cb8dff"/>
+    </radialGradient>
+    <radialGradient id="core" cx=".28" cy=".23" r=".9">
+      <stop stop-color="#fff"/><stop offset=".46" stop-color="#faeeff"/>
+      <stop offset=".82" stop-color="#f1a5ff"/><stop offset="1" stop-color="#ab82ff"/>
+    </radialGradient>
+    <radialGradient id="blue" cx=".28" cy=".22" r=".9">
+      <stop stop-color="white"/><stop offset=".45" stop-color="#78d1fe"/>
+      <stop offset=".82" stop-color="#5147e6"/><stop offset="1" stop-color="#928aff"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#fff"/><stop offset=".3" stop-color="#fcc6ff" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#f0aeff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="node">
+      <circle r="36" fill="url(#halo)" opacity=".57"/>
+      <circle r="15" stroke="#ffedff" stroke-width=".9"/>
+      <ellipse rx="4.6" ry="2.4" cy="-9" transform="rotate(-34)" fill="white" opacity=".83"/>
+    </g>
+    <g id="edge">
+      <path d="M64 123 118 62 210 30 289 64 336 139 248 178 149 174 64 123 200 110Z M118 62 149 174 210 30 248 178 289 64M200 110 118 62M200 110 149 174M200 110 336 139 M200 110 289 64 M200 110 248 178"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h400v230H0z"/>
+  <g fill="none" stroke-width="1" stroke="#d5ccff">
+    <g opacity=".5">
+      <path d="M-10 28 43 54 118 62 102-3M-8 62 43 54 64 123 13 174-6 162M13 174 71 196 64 123 M71 196 149 174 168 238M71 196 52 242M289 64 344 20 414 26M344 20 362 81 289 64M362 81 336 139 412 168M362 81 420 57M248 178 306 205 336 139M306 205 355 234M289 64 221-20"/>
+      <ellipse cx="200" cy="110" rx="182" ry="73" transform="rotate(16 200 110)" stroke-dasharray="2 6"/>
+      <ellipse cx="200" cy="110" rx="164" ry="88" transform="rotate(-19 200 110)" stroke-dasharray="2 6"/>
+    </g>
+    <use href="#edge" stroke-width="6" opacity=".2"/>
+    <use href="#edge" stroke-width="1.7" stroke="white"/>
+  </g>
+  <g fill="url(#pearl)">
+    <use href="#node" x="64" y="123"/><use href="#node" x="210" y="30"/>
+    <use href="#node" x="289" y="64"/><use href="#node" x="248" y="178"/>
+    <use href="#node" transform="translate(362 81) scale(.48)"/><use href="#node" transform="translate(43 54) scale(.4)"/>
+    <use href="#node" transform="translate(71 196) scale(.5)"/>
+  </g>
+  <g fill="url(#blue)">
+    <use href="#node" x="118" y="62"/><use href="#node" x="336" y="139"/><use href="#node" x="149" y="174"/>
+    <use href="#node" transform="translate(306 205) scale(.47)"/>
+  </g>
+  <circle cx="200" cy="110" r="34" fill="none" stroke="#fff" opacity=".8"/>
+  <use href="#node" transform="translate(200 110) scale(1.72)" fill="url(#core)"/>
+  <g fill="#fff">
+    <circle cx="13" cy="174" r="2"/><circle cx="344" cy="20" r="2"/>
+    <circle cx="172" cy="44" r="2"/><circle cx="293" cy="148" r="2"/>
+    <circle cx="93" cy="135" r="2"/><circle cx="157" cy="203" r="1.2"/>
+    <circle cx="250" cy="81" r="1.2"/><circle cx="252" cy="145" r="1.2"/>
+  </g>
+</svg>

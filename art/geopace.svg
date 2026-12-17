@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+  <defs>
+    <linearGradient id="sky" x2=".25" y2="1">
+      <stop stop-color="#f0f9ff"/><stop offset=".65" stop-color="#c6e2ff"/><stop offset="1" stop-color="#9cc5ff"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="30" patternUnits="userSpaceOnUse">
+      <path d="M0 0 60 30M0 30 60 0" stroke="#6895ed" opacity=".6" stroke-width=".6"/>
+      <circle cx="30" cy="15" r="1.2" fill="#fff"/>
+    </pattern>
+    <linearGradient id="blue">
+      <stop stop-color="#244be3"/><stop offset="1" stop-color="#658aff"/>
+    </linearGradient>
+    <linearGradient id="navy">
+      <stop stop-color="#1424aa"/><stop offset="1" stop-color="#2b51c9"/>
+    </linearGradient>
+    <linearGradient id="top" x2=".6" y2="1">
+      <stop stop-color="#e3f6ff"/><stop offset=".55" stop-color="#8ec0ff"/><stop offset="1" stop-color="#698dff"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#172784" stop-opacity=".8"/><stop offset="1" stop-color="#3039a5" stop-opacity="0"/>
+    </radialGradient>
+    <g id="unit">
+      <path d="M-42 0 0 21V38L-42 17Z" fill="url(#blue)"/>
+      <path d="M42 0 0 21V38L42 17Z" fill="url(#navy)"/>
+      <path d="M-42 0 0-21 42 0 0 21Z" fill="url(#top)" stroke="#dcfdff" stroke-width="1.4"/>
+      <path d="M-24 0 0-12 24 0 0 12Z" fill="none" stroke="white" opacity=".65"/>
+      <path d="M-14 0 0-7 14 0 0 7Z" fill="#4c78ff"/>
+      <path d="M-37 10-22 17.5" stroke="#5dfff5" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-12 20V26M-8 22V28M-4 24V30" stroke="#172996" stroke-width="2"/>
+      <path d="M8 25 35 11.5" stroke="#182782" stroke-width="4" stroke-linecap="round"/>
+      <path d="M8 25 17 20.5" stroke="#8cfeff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="tower">
+      <ellipse cy="64" rx="74" ry="35" fill="url(#shadow)"/>
+      <path d="M-54 56 0 29 54 56V62L0 89-54 62Z" fill="#739de8"/>
+      <path d="M-54 56 0 29 54 56 0 83Z" fill="#e9ffff" stroke="white" stroke-width="1.4"/>
+      <path d="M-38 1 0 20 38 1V57L0 76-38 57Z" fill="#1739a9"/>
+      <use href="#unit" y="36"/><use href="#unit" y="18"/><use href="#unit"/>
+    </g>
+    <path id="wires" d="M94 152V123L62 107 154 61 200 84 246 61 338 107 306 123V152L200 205 94 152ZM94 152 200 99 306 152M200 99V205M94 152 16 191-5 180M306 152 384 191 411 177M62 107-4 74M338 107 405 73"/>
+    <g id="joint">
+      <ellipse rx="10" ry="5.5" fill="#fff" stroke="#4981f6" stroke-width="1.7"/>
+      <ellipse rx="5.5" ry="3" fill="#008dff"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h400v230H0z"/>
+  <path fill="url(#grid)" d="M0 0h400v230H0z"/>
+  <g fill="none" stroke-linejoin="round">
+    <use href="#wires" stroke="#e7ffff" stroke-width="7"/>
+    <use href="#wires" stroke="#3372ed" stroke-width="3"/>
+    <use href="#wires" stroke="#8efaff" stroke-width="1.8" stroke-dasharray="15 38"/>
+  </g>
+  <use href="#joint" x="62" y="107"/><use href="#joint" x="338" y="107"/>
+  <use href="#joint" x="200" y="205"/>
+  <use href="#tower" x="200" y="35"/>
+  <use href="#tower" x="94" y="96"/>
+  <use href="#tower" x="306" y="96"/>
+  <use href="#joint" transform="translate(200 152) scale(1.5)"/>
+</svg>
