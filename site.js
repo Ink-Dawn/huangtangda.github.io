@@ -48,8 +48,8 @@ function activeSection() {
   const end = window.scrollY + window.innerHeight >= root.scrollHeight - 3;
   const target = anchors.findIndex(link => link.hash === location.hash);
   const atTarget = target >= 0 && sections[target].getBoundingClientRect().top >= 60;
-  const index = end ? (atTarget ? target : sections.length - 1) :
-    sections.findLastIndex(section => section.getBoundingClientRect().top <= 110);
+  const index = window.scrollY < 3 ? 0 : end ? (atTarget ? target : sections.length - 1) :
+    sections.findLastIndex(section => section.getBoundingClientRect().top <= 92);
   anchors.forEach((link, i) => {
     if (i === index) link.setAttribute('aria-current', 'location');
     else link.removeAttribute('aria-current');
@@ -61,14 +61,31 @@ window.addEventListener('hashchange', activeSection);
 activeSection();
 
 const filters = document.querySelectorAll('[data-filter]');
-filters.forEach(button => button.addEventListener('click', () => {
-  const value = button.dataset.filter;
-  filters.forEach(other => other.setAttribute('aria-pressed', other === button));
+function filterPapers(value) {
+  filters.forEach(button => button.setAttribute('aria-pressed', button.dataset.filter === value));
   document.querySelectorAll('article').forEach(article => {
     article.hidden = value !== 'all' && article.dataset.status !== value;
   });
   activeSection();
-}));
+}
+filters.forEach(button => button.addEventListener('click', () => filterPapers(button.dataset.filter)));
+
+// Index, news, and shared paper links should also work when the target is filtered out.
+function revealPaper(hash) {
+  if (!hash.startsWith('#paper-')) return;
+  const article = document.getElementById(hash.slice(1));
+  if (article?.hidden) {
+    filterPapers('all');
+    article.scrollIntoView();
+  }
+}
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#paper-"]');
+  if (link && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    revealPaper(link.hash);
+  }
+});
+window.addEventListener('hashchange', () => revealPaper(location.hash));
 
 document.querySelectorAll('.summary').forEach(button => {
   const panel = document.getElementById(button.getAttribute('aria-controls'));
